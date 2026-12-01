@@ -30,9 +30,7 @@
   <a href="https://github.com/withermen">
     <img src="https://github-readme-stats.vercel.app/api?username=withermen&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=39FF14&icon_color=00E5FF&text_color=c9d1d9&border_radius=15" alt="GitHub Stats" height="180" />
   </a>
-  <a href="https://github.com/withermen">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=withermen&theme=radical&hide_border=true&background=0D1117&ring=FF00FF&fire=FF00FF&currStreakLabel=39FF14&sideLabels=c9d1d9&dates=8b949e&border_radius=15" alt="GitHub Streak" height="180" />
-  </a>
+  
 </p>
 
 <p align="center">
