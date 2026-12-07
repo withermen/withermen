@@ -4,11 +4,7 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/withermen">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=800&height=50&lines=16+ya%C5%9F%C4%B1nda+%C3%B6%C4%9Frenci+ve+yaz%C4%B1l%C4%B1mc%C4%B1;Sistem+programlama+ve+i%C5%9Fletim+sistemleri;Web+teknolojileri+ve+a%C3%A7%C4%B1k+kaynak+projeler" alt="Typing SVG" />
-  </a>
-</p>
+
 
 ---
 
