@@ -20,14 +20,7 @@
 
 ---
 
-<h2 align="center">İstatistikler</h2>
 
-<p align="center">
-  <a href="https://github.com/withermen">
-    <img src="https://github-readme-stats.vercel.app/api?username=withermen&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=39FF14&icon_color=00E5FF&text_color=c9d1d9&border_radius=15" alt="GitHub Stats" height="180" />
-  </a>
-  
-</p>
 
 <p align="center">
   <a href="https://github.com/withermen">
